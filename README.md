@@ -18,7 +18,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm a **Software Developer** from **Colombia** 🇨🇴, passionate about technology, programming, and building solutions that make a difference.<br><br>- 🔭 I’m currently working on software development projects, web applications, and innovative tech solutions.<br>- 📚 I'm currently learning **.NET, React, Dart, SQL, and software architecture**, while exploring new technologies and clean architecture.</p>
+<p data-importer="text" align="left">I'm a Software Developer from Colombia 🇨🇴, passionate about technology, programming, and building solutions that make a difference.<br><br>- 🔭 I’m currently working on software development projects, web applications, and innovative tech solutions.<br>- 📚 I'm currently learning .NET, React, Dart, SQL, and software architecture, while exploring new technologies and clean architecture.</p>
 
 ###
 
@@ -143,10 +143,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
 </div>
-
-###
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/abrahanbadel/abrahanbadel/snake-output/snake.svg" alt="Snake animation" />
 
 ###
 
